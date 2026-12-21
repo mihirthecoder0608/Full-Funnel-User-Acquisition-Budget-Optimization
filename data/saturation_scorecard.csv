@@ -1,0 +1,15 @@
+campaign_name,channel,elasticity_b,avg_CAC,marginal_CAC,avg_ROAS,marginal_ROAS,spend,action
+Search - Brand,Google,0.464,135.628,292.114,5.859,2.72,588625.07,SCALE
+Retargeting - Dormant Users,Meta,0.537,198.059,368.805,3.64,1.955,657555.48,SCALE
+UAC - Reengagement,Google,0.589,275.942,468.17,2.724,1.605,1177168.94,SCALE
+UAC - Installs,Google,0.906,618.418,682.429,1.116,1.011,4243582.44,HOLD
+Advantage+ App Campaign,Meta,0.829,618.767,745.967,1.105,0.916,3834500.31,CUT / cap budget
+Lookalike - Tier III-V (Agency B),Meta,0.905,630.486,696.933,0.99,0.895,2283622.06,CUT / cap budget
+YouTube - Esports Creators,Google,0.849,654.042,770.111,0.963,0.818,1749561.15,CUT / cap budget
+Reels - Creator Collab,Meta,0.848,673.156,793.628,0.945,0.801,1000309.08,CUT / cap budget
+Stories - Tier II-V,Meta,0.806,767.69,952.646,0.801,0.646,1385679.63,CUT / cap budget
+Interest - Cricket Fans,Meta,0.657,738.34,1123.515,0.953,0.626,1408015.06,CUT / cap budget
+Display - Remarketing,Google,0.546,627.196,1149.153,1.113,0.608,774587.12,CUT / cap budget
+Search - Non-Brand,Google,0.666,779.274,1169.936,0.898,0.598,1387886.11,CUT / cap budget
+Reels - Tier II-III,Meta,0.93,1089.353,1171.675,0.607,0.565,4539334.38,CUT / cap budget
+Feed - Tier I,Meta,0.665,1032.892,1553.309,0.734,0.488,1556567.77,CUT / cap budget
